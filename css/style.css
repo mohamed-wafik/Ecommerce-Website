@@ -945,6 +945,12 @@ footer .bottom-footer .container img {
     border-radius: 8px;
     font-size: 16px;
     background-color: #f9f9f9;
+    caret-color: var(--primary-color);
+}
+.sign-login-box input:focus {
+    border-color: var(--primary-color);
+    box-shadow: 0 0 0 3px rgba(100, 150, 250, 0.2);
+    outline: none;
 }
 .sign-login-box .btn {
     justify-content: center;
