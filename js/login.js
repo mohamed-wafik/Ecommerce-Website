@@ -19,7 +19,7 @@ formLogin.addEventListener("submit", async (e) => {
     });
 
     if (!response.ok) {
-      throw new Error("بيانات الدخول غير صحيحة");
+      throw new Error("data involid");
     }
 
     const data = await response.json();
@@ -28,6 +28,6 @@ formLogin.addEventListener("submit", async (e) => {
 
     window.location.href = "index.html";
   } catch (err) {
-    console.error("حدث خطأ:", err.message);
+    console.error("Error", err.message);
   }
 });
